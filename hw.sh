@@ -3,3 +3,5 @@
 echo "Hello World!"
 
 echo "change from MASTER - commit 1"
+
+echo "change from MASTER - commit 2"
